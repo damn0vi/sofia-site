@@ -941,7 +941,7 @@ document.addEventListener('DOMContentLoaded', function(){
      плавно: число ближе к 0 = очень плавно и медленно "догоняет", ближе к 1 = почти без сглаживания. */
   var SMOOTH_EASE = 0.09;
 
-  var PARALLAX_STRENGTH_HERO = 0.35;   /* фото и текст на главной "отстают" при уходе со стартового экрана */
+     /* фото и текст на главной "отстают" при уходе со стартового экрана */
   var PARALLAX_STRENGTH_PHOTO = 0.15;  /* фото на весь экран (церковь, зима) едут медленнее страницы */
 
   var heroSection = document.getElementById('heroSection');
@@ -957,14 +957,7 @@ document.addEventListener('DOMContentLoaded', function(){
   function computeTargets(){
     var vh = window.innerHeight;
 
-    if(heroSection && heroPhotoEl && heroPhotoEl.classList.contains('in')){
-      var heroRect = heroSection.getBoundingClientRect();
-      if(heroRect.bottom > 0){
-        var shift = -heroRect.top * PARALLAX_STRENGTH_HERO;
-        heroPhotoEl.style.transform = 'translate(-50%, ' + shift + 'px)';
-        if(heroTitleEl) heroTitleEl.style.transform = 'translateY(' + (shift*0.4) + 'px)';
-      }
-    }
+    
 
     fullPhotoImgs.forEach(function(img){
       var parent = img.parentElement;
