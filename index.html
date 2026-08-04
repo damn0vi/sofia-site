@@ -121,7 +121,7 @@
   }
   .hero-photo-wrap.in{opacity:1; transform:translate(-50%, 0);}
   /* РАЗМЕР ФОТО СОФИИ НА ГЛАВНОЙ — height увеличивает/уменьшает фото, max-width — потолок ширины (если фото не растёт, увеличь max-width) */
-  .hero-photo-wrap img{height:100%; width:auto; max-width:82vw;}
+  .hero-photo-wrap img{height:120%; width:auto; max-width:82vw;}
   .hero-foot{
     order:4; display:flex; justify-content:space-between; align-items:flex-end;
     padding:0 130px; /* насколько подписи "листай"/"сделано с любовью" сдвинуты внутрь от края экрана — увеличь, чтобы сдвинуть сильнее */
@@ -1101,7 +1101,7 @@ document.addEventListener('DOMContentLoaded', function(){
       resultTitle:function(score){
         if(score>=7) return 'Ты знаешь Софию на отлично!';
         if(score>=4) return 'Неплохой результат!';
-        return 'Пора узнать Софию получше 🙂';
+        return 'Пора узнать Софию получше(';
       },
       questions:[
         {q:'Какой у Софии знак зодиака?', options:['Дева','Козерог','Близнецы','Телец'], correct:2},
